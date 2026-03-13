@@ -1,0 +1,6 @@
+docker build -t snake-game:latest .
+docker run -d \
+  --name snake-game-container \
+  -p 8080:6080 \
+  -p 5901:5901 \
+  snake-game:latest

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  snake-game:
+    build: .
+    container_name: snake-game
+    ports:
+      - "8080:6080"  # noVNC web interface
+      - "5901:5901"  # VNC direct connection
+    environment:
+      - DISPLAY=:1
+      - RESOLUTION=800x600
+    restart: unless-stopped
+    # Uncomment for volume mounting if you want to modify files
+    # volumes:
+    #   - ./src:/app/src
+    stdin_open: true
+    tty: true

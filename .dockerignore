@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+build.sh
+build.bat
+*.log
+**/node_modules
+**/.classpath
+**/.project
+**/.settings
+**/*.iml
+**/.idea
+**/target
+**/bin
